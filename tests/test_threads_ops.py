@@ -22,7 +22,7 @@ import threads_ops  # noqa: E402
 AS_OF = date(2026, 12, 15)
 PRODUCT_URL = "https://benthepythondev.gumroad.com/l/fcdxen"
 REPO_URL = "https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter"
-LANDING_URL = "https://benthepythondev00.github.io/oss-threads-user-posts-ops-pack/"
+LANDING_URL = "https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter"
 
 
 def write_csv(path: Path, header: list, rows: list) -> None:

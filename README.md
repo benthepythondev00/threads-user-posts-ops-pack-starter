@@ -4,7 +4,6 @@ Audit a Threads user posts export in one command. `threads_ops.py` is a zero-dep
 
 This is the free MIT starter for the [Threads User Posts Ops Pack](https://benthepythondev.gumroad.com/l/fcdxen?utm_source=github_oss&utm_medium=oss_starter&utm_campaign=threads-user-posts-ops-pack) ($59 one-time). The CLI covers validation, engagement math, change review and triage for free. The paid pack adds the 400-row structured sample dataset, an importable 3-node n8n workflow, a Notion workspace blueprint, an ROI calculator and a setup playbook.
 
-- Live docs page: https://benthepythondev00.github.io/oss-threads-user-posts-ops-pack/
 - Source: https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter
 - License: MIT
 - Version: 1.0.0 (verified 2026-12-16)
@@ -190,7 +189,7 @@ The [Threads User Posts Ops Pack](https://benthepythondev.gumroad.com/l/fcdxen?u
 - An ROI spreadsheet calculator (`threads-user-posts-ops-pack_calculator.csv`).
 - A quickstart setup playbook (`PLAYBOOK.md`) with test steps and instructions for your own data.
 
-Instant digital ZIP delivery. Gumroad acts as Merchant of Record and handles EU VAT and sales tax invoices at checkout. The pack was designed with AI tools and verified in code. Product page: [benthepythondev00.github.io/oss-threads-user-posts-ops-pack](https://benthepythondev00.github.io/oss-threads-user-posts-ops-pack/). Support: benthepythondev0@gmail.com.
+Instant digital ZIP delivery. Gumroad acts as Merchant of Record and handles EU VAT and sales tax invoices at checkout. The pack was designed with AI tools and verified in code. Source repository: [threads-user-posts-ops-pack-starter](https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter). Support: benthepythondev0@gmail.com.
 
 ## Development
 

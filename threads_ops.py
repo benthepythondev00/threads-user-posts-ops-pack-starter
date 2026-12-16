@@ -25,7 +25,7 @@ VERSION = "1.0.0"
 PRODUCT_NAME = "Threads User Posts Ops Pack"
 PRODUCT_URL = "https://benthepythondev.gumroad.com/l/fcdxen"
 REPO_URL = "https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter"
-LANDING_URL = "https://benthepythondev00.github.io/oss-threads-user-posts-ops-pack/"
+LANDING_URL = "https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter"
 ATTRIBUTION_URL = PRODUCT_URL + "?utm_source=cli_report&utm_medium=oss_starter&utm_campaign=threads-user-posts-ops-pack"
 
 REQUIRED_COLUMNS = ("post_id", "username", "posted_at")

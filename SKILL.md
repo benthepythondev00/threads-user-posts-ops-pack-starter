@@ -84,4 +84,4 @@ The example rows are fictional. The CLI does not scrape Threads, call Meta APIs,
 
 ## Paid pack
 
-The $59 one-time [Threads User Posts Ops Pack](https://benthepythondev.gumroad.com/l/fcdxen?utm_source=agent_skill&utm_medium=skill_md&utm_campaign=threads-user-posts-ops-pack) adds a 400-row structured sample dataset, an importable 3-node n8n workflow, a Notion workspace blueprint, an ROI spreadsheet calculator and a setup playbook. Docs page: https://benthepythondev00.github.io/oss-threads-user-posts-ops-pack/.
+The $59 one-time [Threads User Posts Ops Pack](https://benthepythondev.gumroad.com/l/fcdxen?utm_source=agent_skill&utm_medium=skill_md&utm_campaign=threads-user-posts-ops-pack) adds a 400-row structured sample dataset, an importable 3-node n8n workflow, a Notion workspace blueprint, an ROI spreadsheet calculator and a setup playbook. Source repository: https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter.

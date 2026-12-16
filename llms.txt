@@ -2,7 +2,7 @@
 
 > threads-ops is a free MIT-licensed Python CLI that audits a Threads user posts CSV or JSON export for engagement totals, rates and flags, reviews metric observations for material percent changes, and serves scored rows from a local read-only JSON API.
 
-- Tool page: https://benthepythondev00.github.io/oss-threads-user-posts-ops-pack/
+- Repository: https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter
 - Source: https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter
 - Paid pack ($59 one-time): https://benthepythondev.gumroad.com/l/fcdxen?utm_source=llms_txt&utm_medium=agent_discovery&utm_campaign=threads-user-posts-ops-pack
 - License: MIT
