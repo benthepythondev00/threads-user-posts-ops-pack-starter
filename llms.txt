@@ -61,7 +61,7 @@ APIs.io manifest: https://raw.githubusercontent.com/benthepythondev00/threads-us
 
 ## Committed examples
 
-- `examples/threads_posts.csv` and `examples/sample_report.json`: 16 fictional posts, 3 accounts, total engagement 7,951, weighted engagement rate 1.01%, 2 high-engagement posts, top post TH-1004 (3,985).
+- `examples/threads_posts.csv` and `examples/sample_report.json`: 16 fictional posts, 3 accounts, total engagement 7,951 on 786,500 views, weighted engagement rate 1.01%, 2 high-engagement posts, top post TH-1004 (3,985).
 - `examples/pack_schema_sample.csv` and `examples/sample_changes.json`: 9 observations, 3 series, 6 comparisons, 4 material changes at 10% threshold (2 up, 2 down), top increase +20.00%, top decrease -25.45%.
 - `payback` defaults: 600 records, $65/hour, 1 minute per record, $50 monthly cost, $59 pack: 10.00 hours saved, $650.00 labor savings, $600.00 net monthly, 2.95 day payback, $7,141.00 first-year net.
 
