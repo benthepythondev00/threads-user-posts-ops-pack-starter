@@ -53,6 +53,7 @@ Required: `id`, `entity_name`, `metric_value`, `currency`, `captured_at`. Group 
 OpenAPI 3.1: https://raw.githubusercontent.com/benthepythondev00/threads-user-posts-ops-pack-starter/main/openapi-3.1.json
 
 Postman Collection v2.1: https://raw.githubusercontent.com/benthepythondev00/threads-user-posts-ops-pack-starter/main/postman_collection.json
+Public Postman workspace: https://www.postman.com/benthepythondev0/threads-user-posts-ops-pack-starter/overview
 
 Agent Skill: https://raw.githubusercontent.com/benthepythondev00/threads-user-posts-ops-pack-starter/main/SKILL.md
 
