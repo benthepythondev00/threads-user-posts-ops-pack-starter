@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "3c9d4f21-8a6b-4f0e-9c2a-threads-posts-ops",
+    "_postman_id": "4b002b1e-bc93-518f-8485-c113bc33cd2b",
     "name": "Threads User Posts Audit API",
     "description": "Requests for the local read-only API served by threads_ops.py serve. Run python3 threads_ops.py serve examples/threads_posts.csv --port 8765 --as-of 2026-12-15 first, then send these requests or fork the collection. OpenAPI spec: https://github.com/benthepythondev00/threads-user-posts-ops-pack-starter/blob/main/openapi-3.1.json. Paid Threads User Posts Ops Pack: https://benthepythondev.gumroad.com/l/fcdxen",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
@@ -40,8 +40,12 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/posts",
-              "host": ["{{baseUrl}}"],
-              "path": ["posts"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts"
+              ]
             },
             "description": "Every scored row with total engagement, engagement rate, days since posting, engagement per day and flags."
           }
@@ -65,8 +69,13 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/posts/{{postId}}",
-              "host": ["{{baseUrl}}"],
-              "path": ["posts", "{{postId}}"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                "{{postId}}"
+              ]
             },
             "description": "One scored post by post_id. Returns JSON 404 with error post_not_found when the id is missing."
           }
@@ -95,8 +104,12 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/summary",
-              "host": ["{{baseUrl}}"],
-              "path": ["summary"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "summary"
+              ]
             },
             "description": "Totals for the loaded export: post counts, engagement sums, averages, top post, flag counts and account breakdown."
           }
@@ -125,8 +138,12 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/schema",
-              "host": ["{{baseUrl}}"],
-              "path": ["schema"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "schema"
+              ]
             },
             "description": "Input columns, aliases, record types and flags for one Threads post row."
           }
@@ -155,8 +172,12 @@
             "header": [],
             "url": {
               "raw": "{{baseUrl}}/health",
-              "host": ["{{baseUrl}}"],
-              "path": ["health"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health"
+              ]
             },
             "description": "Server status check."
           }
