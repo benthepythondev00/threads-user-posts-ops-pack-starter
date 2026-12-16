@@ -45,6 +45,10 @@
           "url": "https://raw.githubusercontent.com/benthepythondev00/threads-user-posts-ops-pack-starter/main/postman_collection.json"
         },
         {
+          "type": "Postman Workspace",
+          "url": "https://www.postman.com/benthepythondev0/threads-user-posts-ops-pack-starter/overview"
+        },
+        {
           "type": "AI Skill",
           "url": "https://raw.githubusercontent.com/benthepythondev00/threads-user-posts-ops-pack-starter/main/SKILL.md"
         }
